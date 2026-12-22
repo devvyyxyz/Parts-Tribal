@@ -1,8 +1,3 @@
 keys palettePalettePages
 	creature_editor_palette_pages~!dv_partstribal_chest
-	creature_editor_palette_pages~!dv_partstribal_details
-	creature_editor_palette_pages~!dv_partstribal_hats
-	creature_editor_palette_pages~!dv_partstribal_masks
-	creature_editor_palette_pages~!dv_partstribal_shoulders
-	creature_editor_palette_pages~!dv_partstribal_symbols
 end
