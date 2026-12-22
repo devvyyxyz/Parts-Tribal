@@ -1,0 +1,31 @@
+int32s palettePagePartItemColumns
+	0
+	0
+	0
+	0
+	1
+	1
+	1
+	1
+end
+int32s palettePagePartItemRows
+	0
+	1
+	2
+	3
+	0
+	1
+	2
+	3
+end
+keys palettePagePartItems
+	tool_rigblock~!ta_loincloths_01
+	tool_rigblock~!ta_chestpieces_02
+	tool_rigblock~!ta_chestpieces_03
+	tool_rigblock~!ta_loincloths_04
+	tool_rigblock~!ta_chestpieces_01
+	tool_rigblock~!ta_loincloths_02
+	tool_rigblock~!ta_loincloths_03
+	tool_rigblock~!ta_chestpieces_04
+end
+key palettePagePartParentPage creature_editor_palette_pages~!dv_partstribal_chest

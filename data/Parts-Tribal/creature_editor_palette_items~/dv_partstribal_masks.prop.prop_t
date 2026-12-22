@@ -1,0 +1,25 @@
+int32s palettePagePartItemColumns
+	0
+	0
+	0
+	1
+	1
+	1
+end
+int32s palettePagePartItemRows
+	0
+	1
+	2
+	0
+	1
+	2
+end
+keys palettePagePartItems
+	tool_rigblock~!ta_masks_03
+	tool_rigblock~!ta_masks_02
+	tool_rigblock~!ta_masks_05
+	tool_rigblock~!ta_masks_04
+	tool_rigblock~!ta_masks_01
+	tool_rigblock~!ta_masks_06
+end
+key palettePagePartParentPage creature_editor_palette_pages~!dv_partstribal_masks

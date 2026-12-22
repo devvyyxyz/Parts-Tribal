@@ -1,0 +1,37 @@
+int32s palettePagePartItemColumns
+	0
+	1
+	0
+	1
+	0
+	1
+	0
+	1
+	0
+	1
+end
+int32s palettePagePartItemRows
+	0
+	0
+	1
+	1
+	2
+	2
+	3
+	3
+	4
+	4
+end
+keys palettePagePartItems
+	tool_rigblock~!ta_hats_07
+	tool_rigblock~!ta_hats_08
+	tool_rigblock~!ta_hats_05
+	tool_rigblock~!ta_hats_03
+	tool_rigblock~!ta_hats_01
+	tool_rigblock~!ta_hats_04
+	tool_rigblock~!ta_hats_02
+	tool_rigblock~!ta_hats_06
+	tool_rigblock~!ta_hairs_03
+	tool_rigblock~!ta_hairs_04
+end
+key palettePagePartParentPage creature_editor_palette_pages~!dv_partstribal_hats

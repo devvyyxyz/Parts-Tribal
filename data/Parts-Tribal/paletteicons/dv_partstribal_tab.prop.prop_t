@@ -1,0 +1,6 @@
+key paletteSetButtonLayout layouts~!0x98F661C7.layout
+key paletteSetButtonIcon CreaturePartIcons~!ta_hats_01.png
+texts paletteSetName
+	"Tribal"
+end
+int32 paletteSetSequenceNumber 1027
